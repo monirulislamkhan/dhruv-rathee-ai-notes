@@ -1,0 +1,13 @@
+
+CREATE technique
+C - Character
+R - Request
+E - Exmaple
+A - Adjustment
+T - Type of output
+E - Extra guidance
+
+Tools
+1. Napkin AI - The visual AI for business storytelling
+2. Gamma | Best AI Presentation Maker & Website Builder
+3. Chronicle: AI Presentation Maker for Professional Slides & AI PPT
